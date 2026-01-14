@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { TasksProvider } from './TasksContext';
 
 import Navbar from './components/Navbar';
@@ -12,7 +12,7 @@ import SearchPage from './pages/SearchPage';
 function App() {
     return (
         <TasksProvider>
-            <BrowserRouter>
+            <HashRouter>
                 <Navbar />
                 <Routes>
                     <Route path="/" element={<HomePage />} />
@@ -22,7 +22,7 @@ function App() {
                     <Route path="/projects" element={<ProjectsPage />} />
                     <Route path="/search" element={<SearchPage />} />
                 </Routes>
-            </BrowserRouter>
+            </HashRouter>
         </TasksProvider>
     );
 }
